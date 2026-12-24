@@ -1,0 +1,43 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Remotion
+node_modules/
+out/
+
+# Downloaded media, transcripts, models, playbooks and renders.
+# Only the empty folders and the synthetic example playbook are tracked.
+data/**
+!data/**/
+!data/**/.gitkeep
+!data/playbooks/example_playbook.json
+!data/playbooks/example_playbook.md
+outputs/**
+!outputs/**/
+!outputs/**/.gitkeep
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Browser cookie exports
+cookies*.txt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

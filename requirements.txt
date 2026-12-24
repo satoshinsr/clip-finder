@@ -1,0 +1,11 @@
+yt-dlp
+youtube-transcript-api
+faster-whisper
+ffmpeg-python
+numpy
+scipy
+Pillow
+pydantic
+opencv-python
+fastapi
+uvicorn

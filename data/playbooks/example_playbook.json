@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "niche": "example",
+  "created_at": "2026-12-23T23:51:23+00:00",
+  "source": {
+    "benchmark_path": "data/benchmarks/example.json",
+    "query": "example",
+    "scouted_at": "2026-12-23T00:00:00+00:00",
+    "shorts_count": 4,
+    "spoken_count": 4,
+    "median_views": 2500.0,
+    "median_engagement_ratio": 0.0375
+  },
+  "hooks": {
+    "window_sec": 3.0,
+    "sample_size": 4,
+    "baseline_engagement_ratio": 0.0375,
+    "styles": [
+      {
+        "name": "question",
+        "count": 3,
+        "share": 0.75,
+        "median_engagement_ratio": 0.035,
+        "median_views": 2000.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-02",
+          "example-03",
+          "example-04"
+        ],
+        "guidance": "Ask something the viewer can answer straight away.",
+        "template": "Which of these [things] can you [do] faster?"
+      },
+      {
+        "name": "problem_setup",
+        "count": 1,
+        "share": 0.25,
+        "median_engagement_ratio": 0.045,
+        "median_views": 4000.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-01"
+        ],
+        "guidance": "Name the everyday problem in the first sentence.",
+        "template": "Your [things] all look the same and [consequence]."
+      }
+    ],
+    "styles_not_seen": [
+      "shock",
+      "reaction",
+      "contrarian_claim",
+      "visual_tease",
+      "bold_claim",
+      "open_loop",
+      "cold_open",
+      "direct_statement"
+    ]
+  },
+  "duration": {
+    "sample_size": 4,
+    "median_sec": 25.0,
+    "buckets": [
+      {
+        "min_sec": 1.0,
+        "max_sec": 15.0,
+        "count": 0,
+        "median_engagement_ratio": null,
+        "median_rank_score": null,
+        "median_views": null
+      },
+      {
+        "min_sec": 16.0,
+        "max_sec": 30.0,
+        "count": 4,
+        "median_engagement_ratio": 0.0375,
+        "median_rank_score": 0.127318,
+        "median_views": 2500.0
+      },
+      {
+        "min_sec": 31.0,
+        "max_sec": 45.0,
+        "count": 0,
+        "median_engagement_ratio": null,
+        "median_rank_score": null,
+        "median_views": null
+      },
+      {
+        "min_sec": 46.0,
+        "max_sec": 60.0,
+        "count": 0,
+        "median_engagement_ratio": null,
+        "median_rank_score": null,
+        "median_views": null
+      }
+    ],
+    "sweet_spot": {
+      "min_sec": 22.0,
+      "max_sec": 28.0,
+      "sample_size": 4,
+      "confidence": "medium"
+    }
+  },
+  "pacing": {
+    "sample_size": 4,
+    "median_words_per_minute": 162.2,
+    "median_beats": 3.0,
+    "median_beat_sec": 7.03,
+    "median_payoff_position": 0.3922,
+    "transitions": [
+      {
+        "from_beat": "hook",
+        "to_beat": "steps",
+        "count": 1
+      },
+      {
+        "from_beat": "steps",
+        "to_beat": "payoff",
+        "count": 1
+      },
+      {
+        "from_beat": "hook",
+        "to_beat": "solution",
+        "count": 1
+      },
+      {
+        "from_beat": "solution",
+        "to_beat": "payoff",
+        "count": 1
+      },
+      {
+        "from_beat": "hook",
+        "to_beat": "comparison",
+        "count": 1
+      },
+      {
+        "from_beat": "comparison",
+        "to_beat": "payoff",
+        "count": 1
+      },
+      {
+        "from_beat": "hook",
+        "to_beat": "twist",
+        "count": 1
+      },
+      {
+        "from_beat": "twist",
+        "to_beat": "payoff",
+        "count": 1
+      }
+    ],
+    "payoff_styles": [
+      {
+        "name": "solution",
+        "count": 2,
+        "share": 0.5,
+        "median_engagement_ratio": 0.0425,
+        "median_views": 3500.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-01",
+          "example-02"
+        ],
+        "guidance": "Show the fixed version, then stop.",
+        "template": null
+      },
+      {
+        "name": "verdict",
+        "count": 1,
+        "share": 0.25,
+        "median_engagement_ratio": 0.035,
+        "median_views": 2000.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-03"
+        ],
+        "guidance": "Give one clear answer and one reason.",
+        "template": null
+      },
+      {
+        "name": "result_reveal",
+        "count": 1,
+        "share": 0.25,
+        "median_engagement_ratio": 0.03,
+        "median_views": 1000.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-04"
+        ],
+        "guidance": "Hold the cause back until the last line.",
+        "template": null
+      }
+    ]
+  },
+  "titles": {
+    "sample_size": 4,
+    "median_length_chars": 42.5,
+    "formulas": [
+      {
+        "name": "how_to",
+        "count": 2,
+        "share": 0.5,
+        "median_engagement_ratio": 0.0425,
+        "median_views": 3500.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-01",
+          "example-02"
+        ],
+        "guidance": "Start with the task.",
+        "template": "How to [task] in [time]"
+      },
+      {
+        "name": "provocative_question",
+        "count": 2,
+        "share": 0.5,
+        "median_engagement_ratio": 0.0325,
+        "median_views": 1500.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-03",
+          "example-04"
+        ],
+        "guidance": "Ask a question the clip really answers.",
+        "template": "Why does [thing] [do that]?"
+      }
+    ],
+    "emotional_triggers": [
+      {
+        "name": "curiosity",
+        "count": 3,
+        "share": 0.75,
+        "median_engagement_ratio": 0.035,
+        "median_views": 2000.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-02",
+          "example-03",
+          "example-04"
+        ],
+        "guidance": "Leave one question open until the end.",
+        "template": null
+      },
+      {
+        "name": "ease",
+        "count": 2,
+        "share": 0.5,
+        "median_engagement_ratio": 0.0425,
+        "median_views": 3500.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-01",
+          "example-02"
+        ],
+        "guidance": "Say how little effort it takes.",
+        "template": null
+      },
+      {
+        "name": "surprise",
+        "count": 1,
+        "share": 0.25,
+        "median_engagement_ratio": 0.03,
+        "median_views": 1000.0,
+        "confidence": "low",
+        "example_ids": [
+          "example-04"
+        ],
+        "guidance": "Rule out the obvious cause first.",
+        "template": null
+      }
+    ]
+  },
+  "rules": [
+    {
+      "applies_to": "hook",
+      "rule": "Open with a question or a problem in the first three seconds.",
+      "evidence_ids": [
+        "example-01",
+        "example-02",
+        "example-03",
+        "example-04"
+      ]
+    },
+    {
+      "applies_to": "duration",
+      "rule": "Aim for 20 to 30 seconds.",
+      "evidence_ids": [
+        "example-01",
+        "example-02",
+        "example-03",
+        "example-04"
+      ]
+    },
+    {
+      "applies_to": "payoff",
+      "rule": "Answer the opening question in the last sentence, then stop.",
+      "evidence_ids": [
+        "example-03",
+        "example-04"
+      ]
+    },
+    {
+      "applies_to": "title",
+      "rule": "Promise only what the clip shows.",
+      "evidence_ids": [
+        "example-01",
+        "example-02"
+      ]
+    }
+  ],
+  "limitations": [
+    "The sample is 4 Shorts that already ranked well. With no weak Shorts to compare against, these are shared traits, not proven causes.",
+    "Hook, pacing and payoff findings use only the 4 of 4 Shorts with usable speech in their transcript.",
+    "The benchmark has no video frames, so visual hooks, cuts and on-screen text were not measured.",
+    "Word times are estimated from caption lines and can be off by about a second.",
+    "This is made-up sample data. The four Shorts, their titles, transcripts and view counts do not exist, so none of the figures mean anything. Build your own playbook before you use the advice."
+  ],
+  "evidence": [
+    {
+      "id": "example-01",
+      "rank": 1,
+      "title": "How to label a sample cable in ten seconds",
+      "url": "https://example.com/shorts/example-01",
+      "duration_sec": 22.0,
+      "view_count": 4000,
+      "engagement_ratio": 0.045,
+      "title_formula": "how_to",
+      "emotional_triggers": [
+        "ease"
+      ],
+      "opening_text": "Your sample cables look the same and you",
+      "words_per_minute": 162.2,
+      "hook_style": "problem_setup",
+      "payoff_style": "solution",
+      "beats": [
+        {
+          "label": "hook",
+          "start_sec": 0.2,
+          "quote": "Your sample cables look the same"
+        },
+        {
+          "label": "steps",
+          "start_sec": 5.01,
+          "quote": "First, write the port number"
+        },
+        {
+          "label": "payoff",
+          "start_sec": 12.78,
+          "quote": "Now every cable tells you"
+        }
+      ]
+    },
+    {
+      "id": "example-02",
+      "rank": 2,
+      "title": "How to test a placeholder script before you run it",
+      "url": "https://example.com/shorts/example-02",
+      "duration_sec": 26.0,
+      "view_count": 3000,
+      "engagement_ratio": 0.04,
+      "title_formula": "how_to",
+      "emotional_triggers": [
+        "ease",
+        "curiosity"
+      ],
+      "opening_text": "Do you run a script without reading it",
+      "words_per_minute": 162.2,
+      "hook_style": "question",
+      "payoff_style": "solution",
+      "beats": [
+        {
+          "label": "hook",
+          "start_sec": 0.2,
+          "quote": "Do you run a script"
+        },
+        {
+          "label": "solution",
+          "start_sec": 3.53,
+          "quote": "Add a dry run flag"
+        },
+        {
+          "label": "payoff",
+          "start_sec": 10.93,
+          "quote": "That is one extra step"
+        }
+      ]
+    },
+    {
+      "id": "example-03",
+      "rank": 3,
+      "title": "Which placeholder layout is easier to read?",
+      "url": "https://example.com/shorts/example-03",
+      "duration_sec": 28.0,
+      "view_count": 2000,
+      "engagement_ratio": 0.035,
+      "title_formula": "provocative_question",
+      "emotional_triggers": [
+        "curiosity"
+      ],
+      "opening_text": "Which of these two layouts can you read",
+      "words_per_minute": 162.2,
+      "hook_style": "question",
+      "payoff_style": "verdict",
+      "beats": [
+        {
+          "label": "hook",
+          "start_sec": 0.2,
+          "quote": "Which of these two layouts"
+        },
+        {
+          "label": "comparison",
+          "start_sec": 3.53,
+          "quote": "The first one puts"
+        },
+        {
+          "label": "payoff",
+          "start_sec": 10.19,
+          "quote": "The first one wins"
+        }
+      ]
+    },
+    {
+      "id": "example-04",
+      "rank": 4,
+      "title": "Why does this sample fan get louder?",
+      "url": "https://example.com/shorts/example-04",
+      "duration_sec": 24.0,
+      "view_count": 1000,
+      "engagement_ratio": 0.03,
+      "title_formula": "provocative_question",
+      "emotional_triggers": [
+        "curiosity",
+        "surprise"
+      ],
+      "opening_text": "Can you hear that sample fan getting louder?",
+      "words_per_minute": 162.2,
+      "hook_style": "question",
+      "payoff_style": "result_reveal",
+      "beats": [
+        {
+          "label": "hook",
+          "start_sec": 0.2,
+          "quote": "Can you hear that sample fan"
+        },
+        {
+          "label": "twist",
+          "start_sec": 6.49,
+          "quote": "It was still loud"
+        },
+        {
+          "label": "payoff",
+          "start_sec": 7.97,
+          "quote": "The filter was blocked"
+        }
+      ]
+    }
+  ]
+}

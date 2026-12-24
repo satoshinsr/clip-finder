@@ -1,0 +1,26 @@
+{
+  "name": "clip-finder-remotion-renderer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Remotion ShortClip composition for the remotion-clip-renderer skill",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render-jobs": "node render.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.550",
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/layout-utils": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "5.9.3"
+  }
+}
