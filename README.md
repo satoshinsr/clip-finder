@@ -2,7 +2,7 @@
 
 Finds the loud moments, scene cuts and speech in a YouTube video or finished stream, then helps you turn the good parts into 1080x1920 clips. A FastAPI dashboard on `127.0.0.1` runs the scans and exports, and Claude Code picks the clips in between.
 
-[How it works](docs/HOW_IT_WORKS.md) · [Build log](docs/BUILD_LOG.md) · [Licence](LICENSE)
+[How it works](docs/HOW_IT_WORKS.md) · [Field guide](docs/FIELD_GUIDE.md) · [Build log](docs/BUILD_LOG.md) · [Licence](LICENSE)
 
 Jump to: [Steps](#the-three-steps) · [Quickstart](#quickstart) · [Layout](#layout) · [Limitations](#limitations)
 
