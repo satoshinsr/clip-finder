@@ -92,7 +92,22 @@ A dashboard export with more than one layout or caption style runs as several co
 
 ## Running, testing and extending
 
-The [README](../README.md#quickstart) has the install steps. To check a scan without writing anything:
+The [README](../README.md#quickstart) has the install steps. Two checks show that an install works. They download nothing.
+
+```powershell
+ffmpeg -version
+uvicorn dashboard.app:app
+```
+
+The first proves that FFmpeg is on `PATH`; look for `--enable-libass` in its output. The second should log `Application startup complete`. Leave it running and ask for the playbook list from another window:
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:8000/api/playbooks | ConvertTo-Json -Depth 4
+```
+
+An answer means that FastAPI started, `local_only()` let you in, and `data/playbooks/` can be read. It says nothing about yt-dlp, Whisper or Remotion. Press Ctrl+C to stop the server.
+
+To check a scan without writing anything:
 
 ```powershell
 python .claude/skills/stream-signal-scanner/scripts/scan_stream.py --url "https://www.youtube.com/watch?v=VIDEO_ID" --dry-run
@@ -114,5 +129,5 @@ Two things to leave alone unless you mean it. Don't move the skill folders, beca
 - The spike detector hears volume only. Laughter, shouting and a loud sound effect look the same to it.
 - The pick step and playbook building need Claude Code. It reads transcripts and stills, so that material leaves your PC.
 - Packages in `requirements.txt` are not pinned, so a new release can change behaviour.
-- The original was built and used on Windows 11. This public version was checked in a Linux container only: `--help` on all ten scripts, the dashboard, and one FFmpeg export of a synthetic video.
-- Not repeated on this version: a live YouTube scan, the pick step, and a Remotion render. It has not been re-run on Windows, and macOS has never been tried.
+- The original was built and used on Windows 11. This public version was checked in a Linux container: `--help` on all ten scripts, the dashboard, and one FFmpeg export of a synthetic video.
+- Not repeated on this version: a live YouTube scan, the pick step, and a Remotion render. On Windows 11, only `ffmpeg -version` and the dashboard start-up have been repeated. macOS has never been tried.

@@ -27,3 +27,7 @@ I left out the downloaded videos, transcripts, benchmarks, playbooks, models and
 - A synthetic video went through the FFmpeg export and came out at 1080x1920, 30 fps, with sound.
 
 A live YouTube scan, the Claude Code steps and a Remotion render still need repeating on this version.
+
+## Checked on Windows 11
+
+24 December 2026: FFmpeg 9.1 was found on `PATH` with libass. The dashboard started, served its page, listed the example playbook and refused an unexpected `Host` header with a 403. No scan or export was run.

@@ -41,3 +41,12 @@ Thumbs.db
 desktop.ini
 .idea/
 .vscode/
+
+# Caches, build output and local reports
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+*.partial.docx
+NESR_*

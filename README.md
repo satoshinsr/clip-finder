@@ -52,11 +52,28 @@ For Remotion renders, install its packages once:
 npm install --prefix ".claude/skills/remotion-clip-renderer/remotion-renderer"
 ```
 
+Check that both FFmpeg programs are found:
+
+```powershell
+ffmpeg -version
+ffprobe -version
+```
+
+If `ffmpeg -version` lists `--enable-libass` in its configuration line, captions will work. If PowerShell can't find the command, open a new window after installing FFmpeg so it picks up the new `PATH`.
+
 Start the dashboard:
 
 ```powershell
 uvicorn dashboard.app:app
 ```
+
+It is ready when the log says `Application startup complete`. For a quick check from a second window:
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:8000/api/playbooks | ConvertTo-Json -Depth 4
+```
+
+A new install answers with the `example` playbook. If port 8000 is taken, add `--port 8765` to the `uvicorn` command.
 
 Open <http://127.0.0.1:8000>, paste a YouTube URL, choose the `example` playbook and press **Scan Stream**. You get a dry run first, which writes nothing. The button for the real run appears once that succeeds.
 
@@ -114,7 +131,7 @@ A few practical things:
 - Python packages aren't pinned. When a download fails, try updating yt-dlp first, because YouTube changes often break it.
 - There are no automated tests.
 
-Built and tested on Windows 11. The checks for this version ran in a Linux container and are listed in the build log. macOS is untested.
+Built and tested on Windows 11. The checks for this version are listed in the build log. macOS is untested.
 
 Only download or republish footage you have the rights to, and follow the terms of the site it comes from.
 
