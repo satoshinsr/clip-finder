@@ -1,8 +1,21 @@
 # clip-finder
 
-Give clip-finder a YouTube video or a finished stream. It works out where the video gets loud, where the picture cuts and what is being said, then helps you turn the good moments into 1080x1920 clips. A FastAPI dashboard on `127.0.0.1` runs the scans and exports. Claude Code picks the clips in between.
+Finds the loud moments, scene cuts and speech in a YouTube video or finished stream, then helps you turn the good parts into 1080x1920 clips. A FastAPI dashboard on `127.0.0.1` runs the scans and exports, and Claude Code picks the clips in between.
+
+[How it works](docs/HOW_IT_WORKS.md) · [Build log](docs/BUILD_LOG.md) · [Licence](LICENSE)
+
+Jump to: [Steps](#the-three-steps) · [Quickstart](#quickstart) · [Layout](#layout) · [Limitations](#limitations)
 
 I built it to avoid paying a hosted clipping service by the minute. The video files, the FFmpeg trimming and the Remotion rendering all stay on my own machine.
+
+## Demo
+
+There is no screenshot yet. When there is, it goes in [`docs/assets/`](docs/assets/):
+
+- `docs/assets/dashboard.png`: the dashboard after a scan, with the `example` playbook selected
+- `docs/assets/demo.gif`: a short trim and export
+
+Use footage you own, and crop out the browser's address bar, bookmarks and any local file paths. To show the image, replace this section's text with `![Dashboard after a scan](docs/assets/dashboard.png)`.
 
 ## The three steps
 
